@@ -42,6 +42,15 @@ a {
     /* Any adjustments for tablets and larger go here.
     Note these styles will be applied to anything 681px or larger -- so tablet AND desktop */
 }
+html, body {
+    /* Sets default font-size to 16px, ensuring 1em = 16px; */
+    font-size: 16px;
+    max-width: 800px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: blanchedalmond;
+    margin: 15px;
+  
+}
 
 /*********************************************************************
   YOUR DESKTOP-ONLY STYLES GO HERE
